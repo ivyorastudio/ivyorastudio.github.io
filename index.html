@@ -184,6 +184,7 @@
   .apps { display: grid; gap: 24px; margin-top: 36px; }
   .app { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(22px, 4vw, 48px); align-items: center; padding: clamp(20px, 3.4vw, 40px); }
   .app .intro { display: grid; gap: 18px; justify-items: start; }
+  .app .gbtns { width: 100%; }
   .app .status.wait { background: var(--brand); color: #fff; }
   .app ul { list-style: none; margin: 0; padding: 0; }
   .app li { padding: 14px 0; border-bottom: 1px solid var(--line); color: var(--soft); line-height: 1.6; }
@@ -394,7 +395,7 @@ const GAMES = [
 /* ===== Apps ===== add "play" (and "privacy") once an app is on Google Play */
 const APPS = [
   {
-    icon: "g-nasq.webp",
+    icon: "g-nasq.webp", play: "https://play.google.com/store/apps/details?id=app.nasq.nasq", privacy: "https://hudasalem176.github.io/NASQ-privacy-policy/",
     ar: { name: "نَسَق", sub: "مهام وعادات وتركيز",
       desc: "مساحة شخصية هادئة تجمع يومك كله في مكان واحد: مهامك وعاداتك وتركيزك وصلاتك، مع القرآن الكريم.",
       features: [["خطّط ليومك", "مهام وتذكيرات وتقويم ومخطط أسبوعي"], ["ابنِ عاداتك", "حديقة تنمو معك، بدون عقوبة على الأيام الفائتة"], ["ركّز بلا مشتتات", "جلسات تركيز توقف التطبيقات التي تختارها"], ["بياناتك لك", "بدون حساب وبدون إعلانات، ويعمل دون إنترنت"]] },
@@ -415,7 +416,7 @@ const T = {
     play: "حمّلها من Google Play", allGames: "صفحة IVYORA على Google Play", privacyGame: "الخصوصية", live: "متاحة الآن",
     soonTitle: "قريبًا من IVYORA", soonLead: "ألعاب نعمل عليها الآن. اختر النوع الذي تحبه وشوف ما ينتظرك.", soon: "قريبًا",
     genres: { all: "الكل", action: "أكشن", adventure: "مغامرة", racing: "سباقات", sim: "محاكاة", style: "أزياء", puzzle: "ذكاء وتركيز", kids: "أطفال" },
-    appsTitle: "تطبيقات من IVYORA", appsLead: "نفس العناية التي نضعها في ألعابنا، لكن ليومك.",
+    appLive: "متاح الآن", appPlay: "حمّله من Google Play", appsTitle: "تطبيقات من IVYORA", appsLead: "نفس العناية التي نضعها في ألعابنا، لكن ليومك.",
     aboutTitle: "استوديو واحد، وعوالم كثيرة",
     aboutLead: "IVYORA استوديو مستقل يصنع ألعابًا من أنواع مختلفة، من لغز تحلّه في دقيقة إلى عالم تعيش فيه أسابيع. مستقلون بطبيعتنا، مبدعون بتصميمنا.",
     values: [
@@ -438,7 +439,7 @@ const T = {
     play: "Get it on Google Play", allGames: "IVYORA on Google Play", privacyGame: "Privacy", live: "Available now",
     soonTitle: "Coming soon from IVYORA", soonLead: "Games we're working on right now. Pick the kind you like and see what's ahead.", soon: "Coming soon",
     genres: { all: "All", action: "Action", adventure: "Adventure", racing: "Racing", sim: "Simulation", style: "Fashion", puzzle: "Skill", kids: "Kids" },
-    appsTitle: "Apps from IVYORA", appsLead: "The same care we put into our games, made for your day.",
+    appLive: "Available now", appPlay: "Get it on Google Play", appsTitle: "Apps from IVYORA", appsLead: "The same care we put into our games, made for your day.",
     aboutTitle: "One studio, many worlds",
     aboutLead: "IVYORA is an independent studio making all kinds of games, from a puzzle you crack in a minute to a world you live in for weeks. Independent by nature, creative by design.",
     values: [
@@ -490,9 +491,12 @@ function renderGames() {
     return `<article class="game app reveal">
       <div class="intro">
         <div class="ghead"><img src="${a.icon}" alt="" width="128" height="128" loading="lazy">
-          <div><span class="status ${a.play ? "" : "wait"}">${a.play ? t.live : t.soon}</span><h3>${d.name}</h3><p class="sub">${d.sub}</p></div></div>
+          <div><span class="status ${a.play ? "" : "wait"}">${a.play ? t.appLive : t.soon}</span><h3>${d.name}</h3><p class="sub">${d.sub}</p></div></div>
         <p>${d.desc}</p>
-        ${a.play ? `<a class="btn primary play" href="${a.play}" target="_blank" rel="noopener">${playIcon}${t.play}</a>` : ""}
+        ${a.play ? `<div class="gbtns">
+          <a class="btn primary play" href="${a.play}" target="_blank" rel="noopener">${playIcon}${t.appPlay}</a>
+          ${a.privacy ? `<a class="btn ghost" href="${a.privacy}">${t.privacyGame}</a>` : ""}
+        </div>` : ""}
       </div>
       <ul>${d.features.map(f => `<li><strong>${f[0]}</strong>${f[1]}</li>`).join("")}</ul>
     </article>`;
