@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="سياسة الخصوصية لتطبيق نَسَق · NASQ privacy policy">
+<title>NASQ Privacy Policy</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Amiri:wght@700&display=swap">
+<style>
+/* Layout: one calm reading column; a deep "night prayer" header band, then
+   sage-tinted sections. Arabic first (RTL), English one tap away. */
+:root {
+  --bg: #f6f8f6;
+  --surface: #ffffff;
+  --ink: #18231f;
+  --soft: #55665f;
+  --line: #dde6e1;
+  --sage: #4f7f6f;
+  --sage-soft: #e5efea;
+  --gold: #b8892e;
+  --band: #141c30;
+  --band-ink: #f3eee2;
+  --font-body: 'Cairo', 'Segoe UI', Tahoma, system-ui, sans-serif;
+  --font-mark: 'Amiri', 'Traditional Arabic', serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1513; --surface: #16201c; --ink: #e8efeb; --soft: #9fb2aa; --line: #26332e;
+    --sage: #7fb3a1; --sage-soft: #1d2b26; --gold: #e2bb62; --band: #0b1020; --band-ink: #f3eee2;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1513; --surface: #16201c; --ink: #e8efeb; --soft: #9fb2aa; --line: #26332e;
+  --sage: #7fb3a1; --sage-soft: #1d2b26; --gold: #e2bb62; --band: #0b1020; --band-ink: #f3eee2;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink); font-family: var(--font-body);
+  font-size: 16px; line-height: 1.85; margin: 0;
+}
+.hero {
+  background: var(--band); color: var(--band-ink);
+  margin-top: calc(-1 * env(safe-area-inset-top, 0px));
+  padding-top: calc(env(safe-area-inset-top, 0px) + 2.5rem); padding-bottom: 2.25rem;
+}
+.wrap {
+  max-width: 760px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.topline { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 12px; }
+.logo {
+  width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center;
+  background: linear-gradient(140deg, #5e8c7c, #3d6b5c); color: #fff; font-weight: 900; font-size: 20px;
+}
+.brand b { font-size: 20px; font-weight: 900; letter-spacing: .02em; }
+.lang { display: flex; background: rgba(255,255,255,.08); border-radius: 12px; padding: 4px; gap: 4px; }
+.lang button {
+  font: inherit; font-size: 14px; font-weight: 700; border: 0; cursor: pointer; color: var(--band-ink);
+  background: transparent; padding: 4px 14px; border-radius: 9px;
+}
+.lang button[aria-pressed="true"] { background: var(--band-ink); color: var(--band); }
+.lang button:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+h1 { font-size: clamp(28px, 6vw, 40px); font-weight: 900; line-height: 1.25; margin: 1.4rem 0 .4rem; text-wrap: balance; }
+.updated { color: rgba(243,238,226,.65); font-size: 14px; margin: 0; }
+.lead { margin: 1rem 0 0; color: rgba(243,238,226,.88); max-width: 62ch; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin-top: 1.5rem; }
+.fact {
+  background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1);
+  border-radius: 14px; padding: 12px 14px; font-size: 14px; line-height: 1.5;
+}
+.fact strong { display: block; color: #f1dfa8; font-size: 15px; margin-bottom: 2px; }
+main { padding-block: 2rem 3rem; }
+section { padding-block: 1.25rem; border-bottom: 1px solid var(--line); }
+section:last-of-type { border-bottom: 0; }
+h2 { font-size: 21px; font-weight: 800; margin: 0 0 .5rem; display: flex; align-items: baseline; gap: 10px; text-wrap: balance; }
+h2 .mark { font-family: var(--font-mark); color: var(--gold); font-size: 22px; line-height: 1; }
+p { margin: .4rem 0; max-width: 68ch; }
+.muted { color: var(--soft); }
+ul { margin: .4rem 0; padding-inline-start: 1.3rem; }
+li { margin: .25rem 0; }
+.table { overflow-x: auto; margin-top: .75rem; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; min-width: 620px; font-size: 14.5px; line-height: 1.7; }
+th, td { text-align: start; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+tr:last-child td { border-bottom: 0; }
+th { background: var(--sage-soft); color: var(--sage); font-weight: 800; font-size: 13px; letter-spacing: .03em; }
+td:first-child { font-weight: 700; white-space: nowrap; }
+.pill { display: inline-block; font-size: 12px; font-weight: 700; color: var(--sage); background: var(--sage-soft); border-radius: 99px; padding: 0 10px; margin-inline-start: 6px; }
+.note { background: var(--sage-soft); border-radius: 14px; padding: 12px 16px; margin-top: .75rem; }
+.contact { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: .5rem; }
+.email {
+  font-family: ui-monospace, Consolas, monospace; font-size: 15px; background: var(--surface);
+  border: 1px solid var(--line); border-radius: 10px; padding: 6px 12px; user-select: all; direction: ltr;
+}
+.copy { font: inherit; font-size: 14px; font-weight: 700; border: 1px solid var(--sage); color: var(--sage); background: transparent; border-radius: 10px; padding: 5px 14px; cursor: pointer; }
+.copy:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+footer { color: var(--soft); font-size: 13px; padding-block: 0 2.5rem; }
+a { color: var(--sage); }
+@media (prefers-reduced-motion: no-preference) { .lang button { transition: background .2s, color .2s; } }
+</style>
+<style>body{margin:0}[hidden]{display:none!important}</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topline">
+      <div class="brand"><div class="logo" aria-hidden="true">ن</div><b>نَسَق · NASQ</b></div>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" id="btn-ar" data-lang="ar" aria-pressed="true">العربية</button>
+        <button type="button" id="btn-en" data-lang="en" aria-pressed="false">English</button>
+      </div>
+    </div>
+    <div data-l="ar">
+      <h1>سياسة الخصوصية</h1>
+      <p class="updated">آخر تحديث: 25 ديسمبر 2026 · الإصدار 1.4.2</p>
+      <p class="lead">نَسَق تطبيق شخصي للمهام والتخطيط والعادات والتركيز والصلاة والنوم والعافية والقرآن الكريم. صُمّم ليعمل على جهازك، وبياناتك تبقى عندك.</p>
+      <div class="facts">
+        <div class="fact"><strong>لا حسابات ولا خوادم</strong>كل بياناتك محفوظة على جهازك فقط.</div>
+        <div class="fact"><strong>لا إعلانات ولا تتبع</strong>لا توجد مكتبات تحليلات أو إعلانات.</div>
+        <div class="fact"><strong>الإنترنت لأمرين فقط</strong>تنزيل تلاوات القرآن، واشتراكات Google Play.</div>
+        <div class="fact"><strong>الحذف بيدك</strong>زر واحد يمحو كل شيء من الجهاز.</div>
+      </div>
+    </div>
+    <div data-l="en" hidden>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: 25 December 2026 · Version 1.4.2</p>
+      <p class="lead">NASQ is a personal app for tasks, planning, habits, focus, prayer, sleep, wellness and the Holy Quran. It is built to work on your device, and your data stays with you.</p>
+      <div class="facts">
+        <div class="fact"><strong>No accounts, no servers</strong>Everything is stored only on your device.</div>
+        <div class="fact"><strong>No ads, no tracking</strong>No analytics or advertising libraries.</div>
+        <div class="fact"><strong>Internet for two things only</strong>Quran recitations and Google Play subscriptions.</div>
+        <div class="fact"><strong>You decide on deletion</strong>One button erases everything.</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <!-- ═════════════ العربية ═════════════ -->
+  <div data-l="ar" dir="rtl" lang="ar">
+    <section>
+      <h2><span class="mark">۞</span>ما الذي يحفظه نَسَق، وأين</h2>
+      <p>كل ما تنشئه أو تضبطه يُحفظ <strong>على جهازك فقط</strong>:</p>
+      <ul>
+        <li>المهام والملاحظات والمرفقات والعادات وسجل التركيز والأوضاع.</li>
+        <li>إعدادات الصلاة وتذكيرات السنن ومنبه الفجر ومنبهات النوم.</li>
+        <li>موضع القراءة في المصحف والعلامات المرجعية والورد اليومي وتقدّم الحفظ.</li>
+        <li>إعدادات وضع الطفل: قائمة التطبيقات المسموحة، ورمز ولي الأمر محفوظاً <strong>بصيغة مشفّرة غير قابلة للاسترجاع</strong> (لا يُحفظ الرمز نفسه).</li>
+      </ul>
+      <p>لا توجد حسابات ولا خوادم، ولا يملك مطوّر التطبيق أي وصول إلى هذه البيانات.</p>
+    </section>
+
+    <section>
+      <h2><span class="mark">۞</span>سجلات العافية</h2>
+      <p>سجلات المزاج والتغذية والدورة الشهرية اختيارية وحساسة، لذلك لها حماية إضافية. تُحفظ <strong>مشفّرة (AES-256)</strong> على جهازك بمفتاح يحتفظ به مخزن المفاتيح الآمن في أندرويد. وهي مستثناة من نسخ Google التلقائي للهاتف، ولا تُرسل إلى أي مكان، ولا تُستخدم للإعلانات أو التحليلات، وتُحسب الأنماط والتقارير على جهازك.</p>
+      <p>قسم الدورة مغلق حتى تفعّليه، ويمكن قفله برمز سري، ونص تذكيره متحفّظ افتراضياً. يمكنك حذف كل نوع من السجلات على حدة من العافية ← خصوصية العافية.</p>
+      <p>نَسَق ليس جهازاً طبياً، ولا يشخّص أي حالة طبية ولا يعالجها ولا يشفيها ولا يمنعها. قيم التغذية ومواعيد الدورة تقديرات وليست نصيحة طبية، ولا تُستخدم لمنع الحمل. استشر مختصاً صحياً في أي أمر يخص صحتك.</p>
+    </section>
+
+    <section>
+      <h2><span class="mark">۞</span>نَسَق بريميوم</h2>
+      <p>نَسَق بريميوم اشتراك اختياري، شهري أو سنوي، وقد تسبقه تجربة مجانية إذا عرضها Google Play. تتم عملية الشراء والدفع بالكامل عبر Google Play وفق سياسة خصوصية Google، ولا يرى نَسَق رقم بطاقتك أو بيانات الدفع ولا يحفظها.</p>
+      <p><strong>على جهازك:</strong> يسأل التطبيق Google Play إن كان لحساب Google هذا اشتراك نشط، ويحفظ سجل الشراء الموقّع (رقم الطلب والمنتج والتاريخ ورمز الشراء وحالة التجديد). يُستخدم السجل لفتح مزايا بريميوم فقط، ومنها فتحها دون إنترنت لمدة تصل إلى 7 أيام.</p>
+      <p><strong>عند المطوّر:</strong> تعرض Google للمطوّر، كأي بائع في متجرها، معلومات الطلبات مثل رقم الطلب والمنتج والتاريخ والمبلغ والدولة. تُستخدم للمحاسبة والمبالغ المستردة والرد على استفساراتك، ولا يمكن ربطها بما تسجّله داخل نَسَق لأنه لا يغادر جهازك.</p>
+      <p>الإلغاء يتم من Google Play ← الدفعات والاشتراكات ← الاشتراكات. حذف بياناتك من نَسَق أو إلغاء تثبيته لا يلغي الاشتراك. وعند انتهاء بريميوم لا يُحذف شيء مما سجّلته.</p>
+    </section>
+
+    <section>
+      <h2><span class="mark">۞</span>استخدام الإنترنت</h2>
+      <p>يستخدم نَسَق الإنترنت لغرضين فقط: <strong>تنزيل تلاوات القرآن الكريم</strong> من موقع EveryAyah.com عند ضغطك على زر الاستماع، ملفاً لكل آية، و<strong>اشتراكات Google Play</strong>.</p>
+      <p>لا يحمل طلب التلاوة إلا اسم القارئ ورقم السورة والآية، ولا يُرسل معه أي شيء من بياناتك. قد يرى خادم الموقع عنوان IP الخاص بجهازك كما يحدث مع أي تنزيل من الإنترنت. تُحفظ الآيات التي استمعت لها على جهازك لتعمل لاحقاً دون إنترنت.</p>
+      <p>نص المصحف (من مشروع تنزيل) والتفسير الميسّر مضمّنان في التطبيق ويعملان دون اتصال.</p>
+    </section>
+
+    <section>
+      <h2><span class="mark">۞</span>الأذونات وسبب كلٍّ منها</h2>
+      <p class="muted">يُطلب كل إذن فقط عند تفعيل الميزة التي تحتاجه، مع شرح السبب قبل ذلك.</p>
+      <div class="table">
+        <table>
+          <thead><tr><th>الإذن</th><th>يُستخدم من أجل</th><th>لا يُستخدم من أجل</th></tr></thead>
+          <tbody>
+            <tr><td>الإشعارات</td><td>التذكيرات التي تحددها: المهام والعادات ومواقيت الصلاة والسنن والتركيز والأوضاع والمزاج والدورة والملخص اليومي، وعرض المنبهات.</td><td>الإعلانات أو أي شيء لم تفعّله بنفسك.</td></tr>
+            <tr><td>المنبّهات والتذكيرات</td><td>رنين منبه الفجر ومنبهات الاستيقاظ وإيصال التذكيرات في وقتها بالضبط.</td><td>—</td></tr>
+            <tr><td>التنبيه بملء الشاشة</td><td>إظهار المنبه فوق شاشة القفل عند رنينه.</td><td>أي شيء غير المنبهات.</td></tr>
+            <tr><td>الموقع التقريبي<span class="pill">مرة واحدة</span></td><td>حساب مواقيت الصلاة لمنطقتك عند ضغط «استخدم موقعي». تُحفظ الإحداثيات على الجهاز، ويمكنك اختيار مدينة بدلاً من ذلك.</td><td>التتبع. لا يُجمع الموقع في الخلفية ولا يُشارك.</td></tr>
+            <tr><td>خدمة إمكانية الوصول</td><td>معرفة <strong>اسم التطبيق الذي يُفتح فقط</strong>، لإيقاف التطبيقات التي اخترتها أثناء التركيز ووقت الصلاة والأوضاع المجدولة، ولإبقاء الطفل على التطبيقات التي سمح بها ولي الأمر في وضع الطفل.</td><td>قراءة محتوى الشاشة أو ما تكتبه أو الاحتفاظ بسجل لاستخدامك. لا يُسجَّل إلا عدد محاولات الفتح الموقوفة، على جهازك.</td></tr>
+            <tr><td>الوصول إلى «عدم الإزعاج»</td><td>تفعيل عدم الإزعاج في الأوضاع التي تطلب ذلك (مثل النوم)، ثم إعادة إعدادك السابق.</td><td>تغيير أي شيء آخر.</td></tr>
+            <tr><td>التشغيل عند الإقلاع</td><td>إعادة جدولة التذكيرات والمنبهات والأوضاع بعد إعادة تشغيل الهاتف.</td><td>—</td></tr>
+            <tr><td>الإنترنت</td><td>تنزيل ملفات تلاوة القرآن، واشتراكات Google Play.</td><td>إرسال أي بيانات عنك أو عن استخدامك.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="mark">۞</span>الأدوات على الشاشة الرئيسية وشاشة القفل</h2>
+      <p>تعرض أدوات نَسَق معلومات من جهازك: مهام اليوم بأسمائها، والصلاة القادمة، وموعد النوم، وحالة وضع الطفل. إذا وضعتها على شاشة القفل فقد يراها من يحمل الهاتف دون فتحه، فاختر ما يناسبك. ولا تعرض الأدوات أي سجل من سجلات العافية.</p>
+    </section>
+
+    <section>
+      <h2><span class="mark">۞</span>المشاركة</h2>
+      <p>لا يشارك نَسَق بياناتك ولا يبيعها ولا يرسلها إلى أي جهة. لا يحتوي على إعلانات أو مكتبات تحليلات أو تتبع.</p>
+    </section>
+
+    <section>
+      <h2><span class="mark">۞</span>النسخ الاحتياطي</h2>
+      <p>عند اختيار «نسخ احتياطي إلى ملف» يكتب نَسَق ملفاً في المكان الذي <strong>تختاره أنت</strong>، وما يحدث للملف بعد ذلك قرارك. الملف غير مشفّر، ولا يتضمن سجلات العافية إلا إذا اخترت ذلك، ولا يتضمن رمز ولي الأمر أو رمز قسم الدورة. وقد ينسخ أندرويد بقية بيانات نَسَق إلى حساب Google الخاص بك إذا كان نسخ الهاتف مفعّلاً.</p>
+    </section>
+
+    <section>
+      <h2><span class="mark">۞</span>حذف بياناتك</h2>
+      <p>تبقى بياناتك على جهازك حتى تحذفها أنت. من الإعدادات، يمحو زر «حذف جميع بياناتي» كل ما حفظه نَسَق على الجهاز نهائياً، ويلغي التذكيرات والمنبهات وقواعد الحظر. كما يزيل إلغاءُ تثبيت التطبيق كل بياناته، ومنها ملفات التلاوة المحفوظة. هذا لا يلغي اشتراك بريميوم؛ يُلغى الاشتراك من Google Play.</p>
+    </section>
+
+    <section>
+      <h2><span class="mark">۞</span>الأطفال ووضع الطفل</h2>
+      <p>نَسَق غير موجّه للأطفال دون 13 عاماً. وضع الطفل أداة يستخدمها ولي الأمر على جهازه ليحدد التطبيقات التي يفتحها طفله. لا يجمع نَسَق أي بيانات عن الطفل ولا يرسلها.</p>
+    </section>
+
+    <section>
+      <h2><span class="mark">۞</span>التغييرات والتواصل</h2>
+      <p>إذا تغيّرت هذه السياسة تُنشر النسخة الجديدة على هذا العنوان بتاريخ جديد.</p>
+      <div class="contact"><span>للتواصل:</span><span class="email" id="email-ar">ivyora.games@gmail.com</span><button type="button" class="copy" data-copy="email-ar">نسخ</button></div>
+    </section>
+  </div>
+
+  <!-- ═════════════ English ═════════════ -->
+  <div data-l="en" dir="ltr" lang="en" hidden>
+    <section>
+      <h2><span class="mark">۞</span>What NASQ stores, and where</h2>
+      <p>Everything you create or set is stored <strong>only on your device</strong>:</p>
+      <ul>
+        <li>Tasks, notes, attachments, habits, focus history and modes.</li>
+        <li>Prayer settings, sunnah reminders, the Fajr alarm and sleep alarms.</li>
+        <li>Your Quran reading position, bookmarks, daily wird and memorization progress.</li>
+        <li>Kids mode settings: the list of allowed apps, and the parent PIN kept <strong>only as a one-way hash</strong> (the PIN itself is never stored).</li>
+      </ul>
+      <p>There are no accounts and no servers. The developer has no access to any of this data.</p>
+    </section>
+
+    <section>
+      <h2><span class="mark">۞</span>Wellness records</h2>
+      <p>Mood, nutrition and menstrual cycle records are optional and sensitive, so they get extra protection. They are stored <strong>encrypted (AES-256)</strong> on your device, with a key held by Android's secure key storage. They are left out of Google's automatic phone backup, never sent anywhere, and never used for advertising or analytics. Patterns and reports are calculated on your device.</p>
+      <p>The period section is off until you turn it on, can be locked with a PIN, and its reminder text is discreet by default. You can delete each kind of record separately in Wellness → Wellness privacy.</p>
+      <p>NASQ is not a medical device and does not diagnose, treat, cure or prevent any medical condition. Nutrition values and cycle dates are estimates, not medical advice, and must not be used for contraception. Consult a healthcare professional about your health.</p>
+    </section>
+
+    <section>
+      <h2><span class="mark">۞</span>NASQ Premium</h2>
+      <p>NASQ Premium is an optional monthly or yearly subscription, with a free trial when Google Play offers one. The purchase and payment happen entirely in Google Play, under Google's privacy policy. NASQ never sees or stores your card number or payment details.</p>
+      <p><strong>On your device:</strong> the app asks Google Play whether this Google account has an active subscription, and keeps the signed purchase record (order number, product, date, purchase token and renewal status). It is used only to unlock Premium, including offline for up to 7 days.</p>
+      <p><strong>With the developer:</strong> as for any seller on its store, Google shows the developer order information such as the order number, product, date, amount and country. It is used for accounting, refunds and answering your questions. It cannot be linked to what you record in NASQ, because that never leaves your device.</p>
+      <p>Cancel in Google Play → Payments & subscriptions → Subscriptions. Deleting your NASQ data or uninstalling the app does not cancel the subscription. When Premium ends, nothing you recorded is deleted.</p>
+    </section>
+
+    <section>
+      <h2><span class="mark">۞</span>Internet use</h2>
+      <p>NASQ uses the Internet for two things only: <strong>downloading Quran recitations</strong> from EveryAyah.com when you press play, one file per verse, and <strong>Google Play subscriptions</strong>.</p>
+      <p>Each recitation request carries only the reciter and the surah and verse number; none of your data is sent with it. Like any download, the site's server can see your device's IP address. Verses you played are kept on your device so they replay offline.</p>
+      <p>The Quran text (from the Tanzil Project) and Tafsir al-Muyassar are bundled with the app and work offline.</p>
+    </section>
+
+    <section>
+      <h2><span class="mark">۞</span>Permissions, and why each one is used</h2>
+      <p class="muted">Each permission is requested only when you turn on the feature that needs it, with the reason explained first.</p>
+      <div class="table">
+        <table>
+          <thead><tr><th>Permission</th><th>Used for</th><th>Not used for</th></tr></thead>
+          <tbody>
+            <tr><td>Notifications</td><td>The reminders you set: tasks, habits, prayer times, sunnah, focus, modes, mood, cycle and the daily summary, and showing alarms.</td><td>Advertising or anything you did not set up.</td></tr>
+            <tr><td>Alarms &amp; reminders</td><td>Ringing the Fajr alarm and wake-up alarms, and delivering reminders exactly on time.</td><td>—</td></tr>
+            <tr><td>Full-screen alerts</td><td>Showing a ringing alarm over the lock screen.</td><td>Anything other than alarms.</td></tr>
+            <tr><td>Approximate location<span class="pill">one time</span></td><td>Calculating prayer times for your area when you tap "Use my location". The coordinates stay on the device; you can choose a city instead.</td><td>Tracking. Location is never collected in the background or shared.</td></tr>
+            <tr><td>Accessibility service</td><td>Seeing <strong>only the name of the app that is opened</strong>, to pause the apps you chose during focus, prayer times and scheduled modes, and to keep a child to the apps a parent allowed in kids mode.</td><td>Reading screen content or what you type, or keeping a usage history. Only a count of blocked attempts is kept, on your device.</td></tr>
+            <tr><td>Do Not Disturb access</td><td>Turning on Do Not Disturb during modes that ask for it (such as Sleep), then restoring your previous setting.</td><td>Changing anything else.</td></tr>
+            <tr><td>Run at startup</td><td>Restoring reminders, alarms and modes after the phone restarts.</td><td>—</td></tr>
+            <tr><td>Internet</td><td>Downloading Quran recitation audio, and Google Play subscriptions.</td><td>Sending any data about you or your use.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="mark">۞</span>Home-screen and lock-screen widgets</h2>
+      <p>NASQ's widgets show information from your device: today's tasks by name, the next prayer, your bedtime, and whether kids mode is on. If you place one on the lock screen, anyone holding the phone can see it without unlocking, so choose what suits you. No widget shows wellness records.</p>
+    </section>
+
+    <section>
+      <h2><span class="mark">۞</span>Sharing</h2>
+      <p>NASQ does not share, sell or transmit your data to anyone. It contains no advertising, analytics or tracking libraries.</p>
+    </section>
+
+    <section>
+      <h2><span class="mark">۞</span>Backups</h2>
+      <p>If you choose "Back up to a file", NASQ writes a file to the location <strong>you</strong> pick. Where that file goes afterwards is up to you. The file is not encrypted; wellness records are included only if you choose to include them, and PINs never are. Android may also back up the rest of NASQ's data to your own Google account if phone backup is on.</p>
+    </section>
+
+    <section>
+      <h2><span class="mark">۞</span>Deleting your data</h2>
+      <p>Your data stays on your device until you delete it. Settings → "Delete all my data" permanently erases everything NASQ stored on the device and cancels its reminders, alarms and blocking rules. Uninstalling the app also removes all of it, including saved recitation files. This does not cancel a Premium subscription; cancel that in Google Play.</p>
+    </section>
+
+    <section>
+      <h2><span class="mark">۞</span>Children and kids mode</h2>
+      <p>NASQ is not directed at children under 13. Kids mode is a tool a parent uses on their own device to choose which apps their child can open. NASQ collects and sends no data about the child.</p>
+    </section>
+
+    <section>
+      <h2><span class="mark">۞</span>Changes and contact</h2>
+      <p>If this policy changes, the new version will be published at this address with a new date.</p>
+      <div class="contact"><span>Contact:</span><span class="email" id="email-en">ivyora.games@gmail.com</span><button type="button" class="copy" data-copy="email-en">Copy</button></div>
+    </section>
+  </div>
+</main>
+
+<footer class="wrap">
+  <span data-l="ar">© 2026 Ivyora · نَسَق</span>
+  <span data-l="en" hidden>© 2026 Ivyora · NASQ</span>
+</footer>
+
+<script>
+(function () {
+  function setLang(l) {
+    document.querySelectorAll('[data-l]').forEach(function (el) { el.hidden = el.getAttribute('data-l') !== l; });
+    document.querySelectorAll('.lang button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === l)); });
+    document.documentElement.lang = l;
+    document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+  }
+  document.querySelectorAll('.lang button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      setLang(b.dataset.lang);
+      if (location.hash !== '#' + b.dataset.lang) history.replaceState(null, '', '#' + b.dataset.lang);
+    });
+  });
+  function fromHash() { setLang(location.hash === '#en' ? 'en' : 'ar'); }
+  window.addEventListener('hashchange', fromHash);
+  fromHash();
+  document.querySelectorAll('.copy').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var el = document.getElementById(btn.dataset.copy);
+      var done = btn.textContent;
+      function selectIt() { var r = document.createRange(); r.selectNodeContents(el); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+      try {
+        navigator.clipboard.writeText(el.textContent).then(function () {
+          btn.textContent = btn.dataset.copy === 'email-ar' ? 'تم النسخ' : 'Copied';
+          setTimeout(function () { btn.textContent = done; }, 1500);
+        }, selectIt);
+      } catch (e) { selectIt(); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
